@@ -1,5 +1,5 @@
 {
-  "overall": "WARN",
+  "overall": "ALERT",
   "checks": [
     {
       "name": "missing_days",
@@ -18,59 +18,59 @@
     },
     {
       "name": "psi_drift",
-      "status": "WARN",
-      "detail": "PSI=0.2420 (warn>0.1, alert>0.25)"
+      "status": "ALERT",
+      "detail": "PSI=0.2601 (warn>0.1, alert>0.25)"
     },
     {
       "name": "var_breach",
       "status": "OK",
-      "detail": "2026-11-27: return 0.8436% within prior 99% VaR 2.9473%"
+      "detail": "2026-11-30: return 1.1782% within prior 99% VaR 2.6445%"
     }
   ],
-  "asof": "2026-11-27",
-  "generated_utc": "2026-11-27T17:35:22.424011+00:00",
+  "asof": "2026-11-30",
+  "generated_utc": "2026-11-30T20:26:33.200174+00:00",
   "fits": {
     "VGS.AX": {
       "model": "GARCH",
       "dist": "t",
       "converged": true,
-      "nu": 6.6705959104890535,
-      "sigma_1d": 0.00942871252785994
+      "nu": 6.71772874676868,
+      "sigma_1d": 0.009231358380694941
     },
     "VAS.AX": {
       "model": "GARCH",
       "dist": "t",
       "converged": true,
-      "nu": 7.065062251735345,
-      "sigma_1d": 0.00801353435602019
+      "nu": 7.132139731288441,
+      "sigma_1d": 0.00807997662773593
     },
     "NDQ.AX": {
       "model": "GARCH",
       "dist": "t",
       "converged": true,
-      "nu": 10.155470122685891,
-      "sigma_1d": 0.01715950372586811
+      "nu": 10.220736352550064,
+      "sigma_1d": 0.016218665057322612
     },
     "^AXJO": {
       "model": "GARCH",
       "dist": "t",
       "converged": true,
-      "nu": 7.353906396232157,
-      "sigma_1d": 0.007891410464530603
+      "nu": 7.440259534509109,
+      "sigma_1d": 0.00827639162698084
     },
     "AUDUSD=X": {
       "model": "GARCH",
       "dist": "t",
       "converged": true,
-      "nu": 7.231888812353056,
-      "sigma_1d": 0.005072626806204825
+      "nu": 7.203930942751112,
+      "sigma_1d": 0.004970750152742312
     },
     "PORTFOLIO": {
       "model": "GARCH",
       "dist": "t",
       "converged": true,
-      "nu": 7.319633675765391,
-      "sigma_1d": 0.010473190855122511
+      "nu": 7.3820974851836265,
+      "sigma_1d": 0.010251243956807921
     }
   }
 }
