@@ -19,58 +19,58 @@
     {
       "name": "psi_drift",
       "status": "ALERT",
-      "detail": "PSI=0.4439 (warn>0.1, alert>0.25)"
+      "detail": "PSI=0.4614 (warn>0.1, alert>0.25)"
     },
     {
       "name": "var_breach",
       "status": "OK",
-      "detail": "2026-12-15: return -0.0116% within prior 99% VaR 1.9869%"
+      "detail": "2026-12-16: return -1.2571% within prior 99% VaR 1.8923%"
     }
   ],
-  "asof": "2026-12-15",
-  "generated_utc": "2026-12-15T03:56:36.737741+00:00",
+  "asof": "2026-12-16",
+  "generated_utc": "2026-12-16T03:03:17.548037+00:00",
   "fits": {
     "VGS.AX": {
       "model": "GARCH",
       "dist": "t",
       "converged": true,
-      "nu": 6.742641949563471,
-      "sigma_1d": 0.006526371578750807
+      "nu": 6.759997985944768,
+      "sigma_1d": 0.008086361117648697
     },
     "VAS.AX": {
       "model": "GARCH",
       "dist": "t",
       "converged": true,
-      "nu": 6.627942315570675,
-      "sigma_1d": 0.007952406642938581
+      "nu": 6.715379347677535,
+      "sigma_1d": 0.008938751450375274
     },
     "NDQ.AX": {
       "model": "GARCH",
       "dist": "t",
       "converged": true,
-      "nu": 10.488101470968136,
-      "sigma_1d": 0.011213419858552523
+      "nu": 10.53885163242974,
+      "sigma_1d": 0.010911507609628016
     },
     "^AXJO": {
       "model": "GARCH",
       "dist": "t",
       "converged": true,
-      "nu": 6.871790490961673,
-      "sigma_1d": 0.007963268385835744
+      "nu": 6.91982842526261,
+      "sigma_1d": 0.009619103348774945
     },
     "AUDUSD=X": {
       "model": "GARCH",
       "dist": "t",
       "converged": true,
-      "nu": 6.956441039648769,
-      "sigma_1d": 0.006193921416084925
+      "nu": 6.984122310249467,
+      "sigma_1d": 0.005979953668168167
     },
     "PORTFOLIO": {
       "model": "GARCH",
       "dist": "t",
       "converged": true,
-      "nu": 7.329462236213898,
-      "sigma_1d": 0.0074951128718068645
+      "nu": 7.4015201113169065,
+      "sigma_1d": 0.008521379815824286
     }
   }
 }
